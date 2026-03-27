@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <title>Clayverse - Background Only</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Background layer -->
+    <div class="hero-bg" id="hero-bg">
+      <div class="hero-overlay"></div>
+
+      <!-- Character Interactive Sub-Hitboxes over the image -->
+      <div class="hitbox" id="hitbox-ceo" style="left: 12%; top: 70%;">
+        <div class="hover-indicator">CEO</div>
+        <div class="dialogue-box hidden" id="dialogue-ceo">
+          <div class="dialogue-name">CEO</div>
+          <p class="dialogue-text" id="text-ceo"></p>
+          <span class="dialogue-prompt">▶</span>
+        </div>
+      </div>
+
+      <div class="hitbox" id="hitbox-marketer" style="left: 31%; top: 60%;">
+        <div class="hover-indicator">Marketer</div>
+        <div class="dialogue-box hidden" id="dialogue-marketer">
+          <div class="dialogue-name">Marketer</div>
+          <p class="dialogue-text" id="text-marketer"></p>
+          <span class="dialogue-prompt">▶</span>
+        </div>
+      </div>
+
+      <div class="hitbox" id="hitbox-cs" style="left: 50%; top: 70%;">
+        <div class="hover-indicator">Customer Service</div>
+        <div class="dialogue-box hidden" id="dialogue-cs">
+          <div class="dialogue-name">CS Team</div>
+          <p class="dialogue-text" id="text-cs"></p>
+          <span class="dialogue-prompt">▶</span>
+        </div>
+      </div>
+
+      <div class="hitbox right-align" id="hitbox-strategy" style="left: 69%; top: 60%;">
+        <div class="hover-indicator">Strategic Planning</div>
+        <div class="dialogue-box hidden left-bubble" id="dialogue-strategy">
+          <div class="dialogue-name">Strategy Team</div>
+          <p class="dialogue-text" id="text-strategy"></p>
+          <span class="dialogue-prompt">▶</span>
+        </div>
+      </div>
+
+      <div class="hitbox right-align" id="hitbox-accounting" style="left: 88%; top: 70%;">
+        <div class="hover-indicator">Accounting</div>
+        <div class="dialogue-box hidden left-bubble" id="dialogue-accounting">
+          <div class="dialogue-name">Accounting</div>
+          <p class="dialogue-text" id="text-accounting"></p>
+          <span class="dialogue-prompt">▶</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating Particles Container -->
+    <canvas id="particles-canvas"></canvas>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
