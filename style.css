@@ -32,7 +32,7 @@ body {
   width: 100vw;
   height: 100vh;
   z-index: 0;
-  background-image: url('/bg.jpg');
+  background-image: url('./bg.jpg');
   background-size: cover;
   background-position: center bottom; /* Anchor to bottom to align desks better */
   background-repeat: no-repeat;
